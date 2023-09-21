@@ -8,3 +8,4 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/msvc.yml)
 [![PSScriptAnalyzer](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/powershell.yml)
+[![OSSAR](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/ossar.yml)
