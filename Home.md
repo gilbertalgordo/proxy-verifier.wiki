@@ -5,3 +5,5 @@ Welcome to the proxy-verifier wiki!
 https://gist.github.com/gilbertalgordo
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/defender-for-devops.yml)
+
+[![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/proxy-verifier/actions/workflows/msvc.yml)
